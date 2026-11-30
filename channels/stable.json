@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "product": "FirstSuite",
   "channel": "stable",
-  "latestVersion": "4.8.1",
-  "publishedAt": "2026-11-30T12:58:53Z",
-  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.8.1",
+  "latestVersion": "4.9.0",
+  "publishedAt": "2026-11-30T20:25:52Z",
+  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.9.0",
   "releaseNotes": [
-    "Přehled Úložiště a retence se zobrazí hned po otevření a delší retenci Monitoru lze uložit bez chyby časového limitu; rychlejší náhled dopadu retence.",
+    "Rychlejší grafy dlouhé historie, Přehled, dashboard a historie Syslogu se načítají průběžně a bez 15s chyb; po aktualizaci serveru už nepřicházejí falešné notifikace o výpadku agentů.",
     "Server a Console aktualizujte společně. Instalátory nejsou podepsány certifikátem."
   ]
 }
