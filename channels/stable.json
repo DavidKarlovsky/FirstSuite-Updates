@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "product": "FirstSuite",
   "channel": "stable",
-  "latestVersion": "4.8.0",
-  "publishedAt": "2026-11-30T08:20:22Z",
-  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.8.0",
+  "latestVersion": "4.8.1",
+  "publishedAt": "2026-11-30T12:58:53Z",
+  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.8.1",
   "releaseNotes": [
-    "Rychlé hledání IP, MAC a názvu v okně Síť (dříve končilo na časovém limitu), odebrání nepoužívaného Collectoru ze seznamu a log pomalých požadavků Serveru.",
+    "Přehled Úložiště a retence se zobrazí hned po otevření a delší retenci Monitoru lze uložit bez chyby časového limitu; rychlejší náhled dopadu retence.",
     "Server a Console aktualizujte společně. Instalátory nejsou podepsány certifikátem."
   ]
 }
