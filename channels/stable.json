@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "product": "FirstSuite",
   "channel": "stable",
-  "latestVersion": "4.9.0",
-  "publishedAt": "2026-11-30T20:25:52Z",
-  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.9.0",
+  "latestVersion": "4.9.1",
+  "publishedAt": "2026-12-01T13:33:12Z",
+  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.9.1",
   "releaseNotes": [
-    "Rychlejší grafy dlouhé historie, Přehled, dashboard a historie Syslogu se načítají průběžně a bez 15s chyb; po aktualizaci serveru už nepřicházejí falešné notifikace o výpadku agentů.",
+    "Opravy po 4.9.0: Processing po upgradu znovu přijímá data od Collectorů, stavové dotazy už nečekají na zámky, fronta Collectoru a dávky Monitoru bez chyb a karantény, název přejmenovaného počítače se aktualizuje z AD i od agenta.",
     "Server a Console aktualizujte společně. Instalátory nejsou podepsány certifikátem."
   ]
 }
