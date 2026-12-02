@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "product": "FirstSuite",
   "channel": "stable",
-  "latestVersion": "4.9.1",
-  "publishedAt": "2026-12-01T13:33:12Z",
-  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.9.1",
+  "latestVersion": "4.10.0",
+  "publishedAt": "2026-12-02T21:11:46Z",
+  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.10.0",
   "releaseNotes": [
-    "Opravy po 4.9.0: Processing po upgradu znovu přijímá data od Collectorů, stavové dotazy už nečekají na zámky, fronta Collectoru a dávky Monitoru bez chyb a karantény, název přejmenovaného počítače se aktualizuje z AD i od agenta.",
+    "Rychlejší načítání Inventáře, Agentů, Logu a Nálezů, hledání v celé historii Syslogu přes index, dávkové grafy a sdílený seznam zařízení v Monitoru, kvóta agentů za NAT a přehlednější skenování IPAM.",
     "Server a Console aktualizujte společně. Instalátory nejsou podepsány certifikátem."
   ]
 }
