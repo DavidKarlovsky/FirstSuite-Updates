@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "product": "FirstSuite",
   "channel": "stable",
-  "latestVersion": "4.10.0",
-  "publishedAt": "2026-12-02T21:11:46Z",
-  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.10.0",
+  "latestVersion": "4.11.0",
+  "publishedAt": "2026-12-03T18:47:38Z",
+  "releasePageUrl": "https://github.com/DavidKarlovsky/FirstSuite/releases/tag/v4.11.0",
   "releaseNotes": [
-    "Rychlejší načítání Inventáře, Agentů, Logu a Nálezů, hledání v celé historii Syslogu přes index, dávkové grafy a sdílený seznam zařízení v Monitoru, kvóta agentů za NAT a přehlednější skenování IPAM.",
+    "Jednodušší SNMP v Monitoru: automatická identifikace a výběr šablon, jedna provozní kontrola, nová záložka SNMP a šablony dalších výrobců včetně tiskáren. IPAM využívá data Monitoru a Agenta a sken doplňuje jména z DNS a NetBIOS a výrobce podle MAC.",
     "Server a Console aktualizujte společně. Instalátory nejsou podepsány certifikátem."
   ]
 }
